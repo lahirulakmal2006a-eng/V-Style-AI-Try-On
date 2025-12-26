@@ -1,0 +1,7 @@
+{
+  "name": "Copy of V-Style AI Try-On",
+  "description": "A cutting-edge Virtual Try-On application powered by Gemini 2.5. Upload your photo and a garment to see an AI-generated preview of how you would look.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
